@@ -34,6 +34,7 @@ TECH STACK AND SKILLS
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/http://www.linkedin.com/in/sri-krishna-loganathan/) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23FF6F00.svg?logo=web&logoColor=white)](https://your-portfolio-link.com)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Srikrishna-data&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Srikrishna-data&theme=dark&hide_border=false)<br/>
